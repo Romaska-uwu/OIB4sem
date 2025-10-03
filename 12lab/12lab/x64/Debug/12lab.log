@@ -1,0 +1,37 @@
+﻿  12lab.cpp
+D:\4_semestr\OIB\LR\12lab\12lab\12lab.cpp(1,7): error C2065: System: необъявленный идентификатор
+D:\4_semestr\OIB\LR\12lab\12lab\12lab.cpp(1,7): error C2187: синтаксическая ошибка: непредвиденный здесь элемент "System"
+D:\4_semestr\OIB\LR\12lab\12lab\12lab.cpp(2,7): error C2065: System: необъявленный идентификатор
+D:\4_semestr\OIB\LR\12lab\12lab\12lab.cpp(2,7): error C2187: синтаксическая ошибка: непредвиденный здесь элемент "System"
+D:\4_semestr\OIB\LR\12lab\12lab\12lab.cpp(2,13): error C2059: синтаксическая ошибка: .
+D:\4_semestr\OIB\LR\12lab\12lab\12lab.cpp(3,7): error C2065: System: необъявленный идентификатор
+D:\4_semestr\OIB\LR\12lab\12lab\12lab.cpp(3,7): error C2187: синтаксическая ошибка: непредвиденный здесь элемент "System"
+D:\4_semestr\OIB\LR\12lab\12lab\12lab.cpp(3,13): error C2059: синтаксическая ошибка: .
+D:\4_semestr\OIB\LR\12lab\12lab\12lab.cpp(4,7): error C2065: System: необъявленный идентификатор
+D:\4_semestr\OIB\LR\12lab\12lab\12lab.cpp(4,7): error C2187: синтаксическая ошибка: непредвиденный здесь элемент "System"
+D:\4_semestr\OIB\LR\12lab\12lab\12lab.cpp(4,13): error C2059: синтаксическая ошибка: .
+D:\4_semestr\OIB\LR\12lab\12lab\12lab.cpp(5,7): error C2065: System: необъявленный идентификатор
+D:\4_semestr\OIB\LR\12lab\12lab\12lab.cpp(5,7): error C2187: синтаксическая ошибка: непредвиденный здесь элемент "System"
+D:\4_semestr\OIB\LR\12lab\12lab\12lab.cpp(5,13): error C2059: синтаксическая ошибка: .
+D:\4_semestr\OIB\LR\12lab\12lab\12lab.cpp(52,19): error C3646: GenerateAESKey: неизвестный спецификатор переопределения
+D:\4_semestr\OIB\LR\12lab\12lab\12lab.cpp(52,34): error C2059: синтаксическая ошибка: )
+D:\4_semestr\OIB\LR\12lab\12lab\12lab.cpp(53,5): error C2334: непредвиденные лексемы перед "{"; пропуск вероятного тела функции
+D:\4_semestr\OIB\LR\12lab\12lab\12lab.cpp(62,19): error C3646: EncryptAES: неизвестный спецификатор переопределения
+D:\4_semestr\OIB\LR\12lab\12lab\12lab.cpp(62,30): error C2065: string: необъявленный идентификатор
+D:\4_semestr\OIB\LR\12lab\12lab\12lab.cpp(62,37): error C2146: синтаксическая ошибка: отсутствие ")" перед идентификатором "plainText"
+D:\4_semestr\OIB\LR\12lab\12lab\12lab.cpp(63,5): error C2334: непредвиденные лексемы перед "{"; пропуск вероятного тела функции
+D:\4_semestr\OIB\LR\12lab\12lab\12lab.cpp(82,19): error C3646: DecryptAES: неизвестный спецификатор переопределения
+D:\4_semestr\OIB\LR\12lab\12lab\12lab.cpp(82,30): error C2065: byte: необъявленный идентификатор
+D:\4_semestr\OIB\LR\12lab\12lab\12lab.cpp(82,35): error C7732: expected an expression before ']'
+D:\4_semestr\OIB\LR\12lab\12lab\12lab.cpp(82,37): error C2146: синтаксическая ошибка: отсутствие ")" перед идентификатором "encryptedData"
+D:\4_semestr\OIB\LR\12lab\12lab\12lab.cpp(83,5): error C2334: непредвиденные лексемы перед "{"; пропуск вероятного тела функции
+D:\4_semestr\OIB\LR\12lab\12lab\12lab.cpp(100,19): error C3646: ComputeSHA256: неизвестный спецификатор переопределения
+D:\4_semestr\OIB\LR\12lab\12lab\12lab.cpp(100,33): error C2065: string: необъявленный идентификатор
+D:\4_semestr\OIB\LR\12lab\12lab\12lab.cpp(100,40): error C2146: синтаксическая ошибка: отсутствие ")" перед идентификатором "input"
+D:\4_semestr\OIB\LR\12lab\12lab\12lab.cpp(101,5): error C2334: непредвиденные лексемы перед "{"; пропуск вероятного тела функции
+D:\4_semestr\OIB\LR\12lab\12lab\12lab.cpp(109,19): error C3646: SignData: неизвестный спецификатор переопределения
+D:\4_semestr\OIB\LR\12lab\12lab\12lab.cpp(109,28): error C2065: string: необъявленный идентификатор
+D:\4_semestr\OIB\LR\12lab\12lab\12lab.cpp(109,35): error C2146: синтаксическая ошибка: отсутствие ")" перед идентификатором "data"
+D:\4_semestr\OIB\LR\12lab\12lab\12lab.cpp(110,5): error C2334: непредвиденные лексемы перед "{"; пропуск вероятного тела функции
+D:\4_semestr\OIB\LR\12lab\12lab\12lab.cpp(117,33): error C2061: синтаксическая ошибка: идентификатор "string"
+D:\4_semestr\OIB\LR\12lab\12lab\12lab.cpp(123,1): error C1004: непредвиденное обнаружение конца файла
